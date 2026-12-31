@@ -1,0 +1,59 @@
+{
+  "id": "chem_thermodynamics",
+  "title": "Chemical Thermodynamics (ΔH, ΔG)",
+  "subject": "Chemistry",
+  "classLevel": 11,
+  "type": "CHAPTER",
+  "durationSec": 180,
+  "sizeKb": 3,
+  "questions": [
+    {
+      "id": "chem_thermo_01",
+      "subject": "Chemistry",
+      "topic": "Enthalpy & First Law",
+      "text": "For the reaction H₂SO₄(aq) + 2NaOH(aq) → Na₂SO₄(aq) + 2H₂O(l), the enthalpy of neutralization (ΔH) per mole of H₂O formed is approximately:",
+      "options": [
+        "−57.1 kJ mol⁻¹",
+        "+57.1 kJ mol⁻¹",
+        "−114.2 kJ mol⁻¹",
+        "0 kJ mol⁻¹"
+      ],
+      "correctIndex": 0,
+      "explanation": "Strong acid + strong base neutralization yields approximately ΔH = −57.1 kJ per mole of water formed. For 2 moles of H₂O it is −114.2 kJ.",
+      "ncertRef": "NCERT Class 11 Chemistry, Ch. 6, Sec. 6.4",
+      "diagramUrl": null
+    },
+    {
+      "id": "chem_thermo_02",
+      "subject": "Chemistry",
+      "topic": "Gibbs Free Energy",
+      "text": "A chemical reaction is spontaneous at ALL temperatures when:",
+      "options": [
+        "ΔH > 0 and ΔS < 0",
+        "ΔH < 0 and ΔS > 0",
+        "ΔH < 0 and ΔS < 0",
+        "ΔH > 0 and ΔS > 0"
+      ],
+      "correctIndex": 1,
+      "explanation": "Since ΔG = ΔH − TΔS, when ΔH < 0 and ΔS > 0, ΔG is always negative at every temperature T > 0, making the reaction spontaneous at all temperatures.",
+      "ncertRef": "NCERT Class 11 Chemistry, Ch. 6, Sec. 6.6",
+      "diagramUrl": null
+    },
+    {
+      "id": "chem_thermo_03",
+      "subject": "Chemistry",
+      "topic": "Ideal Gas Expansion",
+      "text": "For an isothermal reversible expansion of 1 mol of an ideal gas, ΔU equals:",
+      "options": [
+        "nRT ln(V₂/V₁)",
+        "−nRT ln(V₂/V₁)",
+        "0",
+        "ΔH − PΔV"
+      ],
+      "correctIndex": 2,
+      "explanation": "Internal energy (U) of an ideal gas depends only on temperature. At constant temperature (ΔT = 0), ΔU = 0.",
+      "ncertRef": "NCERT Class 11 Chemistry, Ch. 6, Sec. 6.2",
+      "diagramUrl": null
+    }
+  ]
+}

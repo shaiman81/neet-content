@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-31T00:00:00Z",
+  "items": [
+    {
+      "id": "chem_thermodynamics",
+      "title": "Chemical Thermodynamics (ΔH, ΔG)",
+      "subject": "Chemistry",
+      "classLevel": 11,
+      "type": "CHAPTER",
+      "questionCount": 3,
+      "durationSec": 180,
+      "sizeKb": 3,
+      "jsonUrl": "chapters/chem_thermodynamics.json"
+    }
+  ]
+}

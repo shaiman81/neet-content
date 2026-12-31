@@ -1,0 +1,107 @@
+{
+  "id": "neet_weekly_01",
+  "title": "All-India NEET Sunday Live Mock #1",
+  "subject": "Biology",
+  "classLevel": 12,
+  "type": "FULL_MOCK",
+  "durationSec": 360,
+  "sizeKb": 4,
+  "questions": [
+    {
+      "id": "wk01_bio_01",
+      "subject": "Biology",
+      "topic": "Cell: The Unit of Life",
+      "text": "Which organelle contains circular DNA and 70S ribosomes and is described as semi-autonomous?",
+      "options": [
+        "Golgi apparatus",
+        "Mitochondria",
+        "Lysosome",
+        "Peroxisome"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mitochondria (and chloroplasts) possess their own circular DNA molecule and 70S ribosomes, allowing them to synthesize some of their own proteins.",
+      "ncertRef": "NCERT Class 11 Biology, Ch. 8, Sec. 8.5.4",
+      "diagramUrl": null
+    },
+    {
+      "id": "wk01_bio_02",
+      "subject": "Biology",
+      "topic": "Cell: The Unit of Life",
+      "text": "The axonemal microtubule arrangement found in eukaryotic cilia and flagella is:",
+      "options": [
+        "9 + 0",
+        "9 + 2",
+        "8 + 2",
+        "7 + 2"
+      ],
+      "correctIndex": 1,
+      "explanation": "Eukaryotic cilia and flagella have 9 peripheral doublet microtubules and 2 central singlet microtubules (9 + 2 array), whereas centrioles show a 9 + 0 array.",
+      "ncertRef": "NCERT Class 11 Biology, Ch. 8, Sec. 8.5.8",
+      "diagramUrl": null
+    },
+    {
+      "id": "wk01_phy_01",
+      "subject": "Physics",
+      "topic": "Electrostatics",
+      "text": "The electric field inside a uniformly charged thin spherical conducting shell of radius R is:",
+      "options": [
+        "kQ / R²",
+        "kQ / r²",
+        "Zero everywhere inside",
+        "Infinite at the centre"
+      ],
+      "correctIndex": 2,
+      "explanation": "By Gauss's law, a Gaussian sphere inside the shell encloses zero charge (q_enc = 0), so the electric field E is identically zero at every interior point.",
+      "ncertRef": "NCERT Class 12 Physics, Ch. 1, Sec. 1.15.3",
+      "diagramUrl": null
+    },
+    {
+      "id": "wk01_phy_02",
+      "subject": "Physics",
+      "topic": "Electrostatics",
+      "text": "Two point charges +q and +q are separated by distance r. If r is doubled, the electrostatic force between them becomes:",
+      "options": [
+        "F / 2",
+        "F / 4",
+        "2F",
+        "4F"
+      ],
+      "correctIndex": 1,
+      "explanation": "By Coulomb's law, F ∝ 1/r². Doubling r changes r² to (2r)² = 4r², so force becomes F/4.",
+      "ncertRef": "NCERT Class 12 Physics, Ch. 1, Sec. 1.6",
+      "diagramUrl": null
+    },
+    {
+      "id": "wk01_chem_01",
+      "subject": "Chemistry",
+      "topic": "Solutions",
+      "text": "Which colligative property is most commonly preferred to determine the molar mass of proteins and polymers?",
+      "options": [
+        "Relative lowering of vapour pressure",
+        "Elevation in boiling point",
+        "Depression in freezing point",
+        "Osmotic pressure"
+      ],
+      "correctIndex": 3,
+      "explanation": "Osmotic pressure is preferred for macromolecules because it is measurable at room temperature and even very dilute molarities produce a large, accurate reading.",
+      "ncertRef": "NCERT Class 12 Chemistry, Ch. 1, Sec. 1.6.4",
+      "diagramUrl": null
+    },
+    {
+      "id": "wk01_chem_02",
+      "subject": "Chemistry",
+      "topic": "Solutions",
+      "text": "For an ideal solution obeying Raoult's law over the entire concentration range, ΔH_mix and ΔV_mix are:",
+      "options": [
+        "ΔH_mix > 0, ΔV_mix > 0",
+        "ΔH_mix < 0, ΔV_mix < 0",
+        "ΔH_mix = 0, ΔV_mix = 0",
+        "ΔH_mix = 0, ΔV_mix > 0"
+      ],
+      "correctIndex": 2,
+      "explanation": "In an ideal solution, A–B interactions equal A–A and B–B interactions, so enthalpy of mixing (ΔH_mix) and volume of mixing (ΔV_mix) are both zero.",
+      "ncertRef": "NCERT Class 12 Chemistry, Ch. 1, Sec. 1.5.1",
+      "diagramUrl": null
+    }
+  ]
+}
