@@ -1,6 +1,6 @@
 {
-  "version": 3,
-  "updatedAt": "2026-12-31T20:54:00Z",
+  "version": 4,
+  "updatedAt": "2026-12-31T21:11:00Z",
   "items": [
     {
       "id": "bio_the_living_world",
@@ -914,6 +914,18 @@
       "durationSec": 10800,
       "sizeKb": 162,
       "jsonUrl": "mocks/full_mock_01.json"
+    },
+    {
+      "id": "pyq_neet_2026",
+      "title": "NTA NEET UG 2026 – Code 70",
+      "subject": "Biology",
+      "classLevel": 12,
+      "type": "PYQ",
+      "year": 2026,
+      "questionCount": 177,
+      "durationSec": 10800,
+      "sizeKb": 111,
+      "jsonUrl": "pyqs/pyq_neet_2026.json"
     }
   ]
 }
