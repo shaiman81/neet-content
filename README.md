@@ -18,6 +18,14 @@ neet-content/
 └── README.md
 ```
 
+## Syllabus Coverage in `index.json` (82 Chapters — ~19 KB)
+
+- **Biology (32):** Class 11 (19) + Class 12 (13) — `bio_cell_unit_of_life` is bundled inside the APK.
+- **Physics (29):** Class 11 (14) + Class 12 (14) + `Experimental Skills` (NMC Unit 20) — `phy_electrostatics` is bundled inside the APK.
+- **Chemistry (21):** Class 11 (9) + Class 12 (10) + `p-Block Elements` (NMC Unit 10) + `Principles Related to Practical Chemistry` (NMC Unit 20) — `chem_thermodynamics.json` is already live here as a sample pack.
+
+> Add the matching `chapters/<id>.json` file for each pending chapter in `index.json` (and update `questionCount`, `durationSec`, `sizeKb`, and bump `"version"`).
+
 ## How to Add a New Chapter / PYQ / Full Mock
 
 1. Create a JSON file inside `chapters/`, `pyqs/`, `mocks/`, or `weekly/` using the exact schema below.
