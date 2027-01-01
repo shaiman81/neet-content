@@ -1,0 +1,9 @@
+{
+  "latest_version_code": 1,
+  "min_required_version_code": 1,
+  "latest_version_name": "1.0.0",
+  "force_update": false,
+  "update_title": "Update Available!",
+  "update_message": "A new version of NEET2Doctor is ready on Google Play with new tests, diagrams, and improvements.",
+  "play_store_url": "https://play.google.com/store/apps/details?id=com.neet2doctor.app"
+}
