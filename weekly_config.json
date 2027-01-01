@@ -1,0 +1,9 @@
+{
+  "weekly_test_id": "neet_weekly_01",
+  "weekly_test_title": "All-India NEET Sunday Live Mock #1",
+  "weekly_test_syllabus": "Biology: Cell Unit of Life • Physics: Electrostatics • Chemistry: Solutions",
+  "weekly_start_utc": "2027-01-03T08:30:00Z",
+  "weekly_end_utc": "2027-01-03T11:30:00Z",
+  "weekly_result_utc": "2027-01-03T14:30:00Z",
+  "weekly_json_url": "https://raw.githubusercontent.com/shaiman81/neet-content/main/weekly/neet_weekly_01.json"
+}
