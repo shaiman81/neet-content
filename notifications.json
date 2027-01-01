@@ -1,6 +1,12 @@
 {
   "notifications": [
     {
+      "id": "sunday_live_test_reminder_01",
+      "title": "Sunday Live Mock #1 is Coming!",
+      "message": "3 Jan 2027 ko 2:00 PM – 5:00 PM IST tak All-India NEET Sunday Live Mock #1 hoga. AIR tab me abhi Register karo!",
+      "date": "2027-01-01"
+    },
+    {
       "id": "welcome_neet2doctor",
       "title": "Welcome to NEET2Doctor!",
       "message": "Class 11 Biology Ch. 1 (The Living World — 50 bilingual EN/HI MCQs) and NEET UG 2026 PYQ with clean diagrams are now live.",
