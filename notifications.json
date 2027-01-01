@@ -1,8 +1,8 @@
 {
   "notifications": [
     {
-      "id": "welcome_2027",
-      "title": "Welcome to NEET Prep Lite!",
+      "id": "welcome_neet2doctor",
+      "title": "Welcome to NEET2Doctor!",
       "message": "Class 11 Biology Ch. 1 (The Living World — 50 bilingual EN/HI MCQs) and NEET UG 2026 PYQ with clean diagrams are now live.",
       "date": "2027-01-01"
     }
