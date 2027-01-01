@@ -144,6 +144,16 @@
           <td>When you tap &ldquo;Register Now&rdquo; on a Weekly Live Test, the app subscribes your device to that test&rsquo;s reminder topic (e.g., <code>weekly_neet_weekly_01</code>) to send optional exam reminders.</td>
         </tr>
         <tr>
+          <td><strong>In-App Question Reports</strong><br />(question ID, chapter ID, issue category, optional note)</td>
+          <td>Cloud Firestore (<code>question_reports</code>)</td>
+          <td>Helps us fix typos, wrong answers, or missing diagrams reported directly inside the app. Reports are private to developers and are not shown publicly.</td>
+        </tr>
+        <tr>
+          <td><strong>App Analytics &amp; Usage Events</strong></td>
+          <td>Google Analytics for Firebase (GA4)</td>
+          <td>Collects anonymous/pseudonymous app usage events (e.g., tests started/submitted, weekly registration, device model, OS version, approximate region) to help improve app reliability and question quality.</td>
+        </tr>
+        <tr>
           <td><strong>Advertising &amp; Diagnostic Identifiers</strong></td>
           <td>Google AdMob / Google Play Services</td>
           <td>When ads are enabled in production builds, Google AdMob may process your Android Advertising ID (AAID), approximate IP-based region, device model, and ad interaction events to serve and measure ads.</td>
@@ -159,7 +169,7 @@
       <tbody>
         <tr>
           <td><code>android.permission.INTERNET</code></td>
-          <td>Required to fetch mock test packs, PYQ JSONs, diagram/graph images, announcements, accurate UTC server time, Firebase Weekly Live Test schedules/leaderboards, and ads.</td>
+          <td>Required to fetch mock test packs, PYQ JSONs, diagram/graph images, announcements, accurate UTC server time, Firebase Weekly Live Test schedules/leaderboards, analytics, and ads.</td>
         </tr>
         <tr>
           <td><code>android.permission.ACCESS_NETWORK_STATE</code></td>
@@ -170,8 +180,8 @@
           <td>Optional permission requested only when you tap &ldquo;Register Now&rdquo; for a Weekly Live Test, allowing reminders when a live mock test opens or results are declared. You can deny or disable this anytime in Android Settings.</td>
         </tr>
         <tr>
-          <td><code>com.google.android.gms.permission.AD_ID</code><br />(included by Google Mobile Ads SDK)</td>
-          <td>Used solely by Google AdMob (when ads are active) for ad delivery, frequency capping, fraud prevention, and measurement in accordance with Google Play policy.</td>
+          <td><code>com.google.android.gms.permission.AD_ID</code><br />(included by Google Mobile Ads &amp; Analytics SDKs)</td>
+          <td>Used by Google AdMob (when ads are active) and Google Analytics for Firebase for measurement, frequency capping, and fraud prevention in accordance with Google Play policy.</td>
         </tr>
       </tbody>
     </table>
@@ -188,9 +198,9 @@
     <h2>4. Third-Party Services &amp; Data Processors</h2>
     <p>The App uses the following trusted third-party services, each governed by its own privacy policy:</p>
     <ul>
-      <li><strong>Google Firebase</strong> (Authentication, Cloud Firestore, Remote Config, Cloud Messaging) &mdash; <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy &amp; Security</a></li>
+      <li><strong>Google Firebase</strong> (Authentication, Cloud Firestore, Remote Config, Cloud Messaging, Google Analytics for Firebase) &mdash; <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy &amp; Security</a></li>
       <li><strong>Google AdMob / Play Services Ads</strong> &mdash; <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a></li>
-      <li><strong>GitHub / jsDelivr CDN</strong> &mdash; Delivers static study JSON files, diagram images, and in-app announcements over HTTPS. Standard server logs (IP address, user-agent) may be processed temporarily by these CDNs to serve content securely.</li>
+      <li><strong>GitHub / jsDelivr CDN</strong> &mdash; Delivers static study JSON files, weekly schedules, diagram images, and in-app announcements over HTTPS. Standard server logs (IP address, user-agent) may be processed temporarily by these CDNs to serve content securely.</li>
     </ul>
 
     <h2>5. Data Storage, Security &amp; Retention</h2>
@@ -218,7 +228,7 @@
     <h2>9. Contact Us</h2>
     <p>For privacy questions, support, or data deletion requests, contact us at:<br />
       <strong>Email:</strong> <a href="mailto:shahtabbi@gmail.com">shahtabbi@gmail.com</a><br />
-      <strong>App:</strong> NEET2Doctor (Package: <code>com.neetpreplite.app</code>)
+      <strong>App:</strong> NEET2Doctor (Package: <code>com.neet2doctor.app</code>)
     </p>
 
     <footer>NEET2Doctor &bull; Mock Test &amp; PYQ &bull; <a href="about.html">About Us</a> &bull; <a href="terms.html">Terms &amp; Conditions</a></footer>
