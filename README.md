@@ -1,6 +1,6 @@
-# NEET Prep Lite — Content Repository (`neet-content`)
+# NEET2Doctor — Content Repository (`neet-content`)
 
-> **Important Security Note:** This public repository stores **ONLY** study question JSON files, optional WebP diagrams, and `privacy.html` for jsDelivr CDN delivery (`₹0` hosting cost). **Never** upload Android source code, `.jks`/`.keystore` files, `keystore.properties`, `google-services.json`, or API keys here.
+> **Important Security Note:** This public repository stores **ONLY** study question JSON files, optional WebP diagrams, `notifications.json`, and legal pages (`privacy.html`, `terms.html`, `about.html`) for jsDelivr CDN / GitHub Pages delivery (`₹0` hosting cost). **Never** upload Android source code, `.jks`/`.keystore` files, `keystore.properties`, `google-services.json`, or API keys here.
 
 ## Folder Structure
 
@@ -37,7 +37,7 @@ neet-content/
 
 - `subject`: `"Biology"`, `"Physics"`, or `"Chemistry"`
 - `classLevel`: `11` or `12`
-- `type`: `"CHAPTER"`, `"PYQ"`, or `"FULL_MOCK"`
+- `type`: `"CHAPTER"`, `"PYQ"`, `"FULL_MOCK"`, or `"WEEKLY"`
 - `year`: integer (only needed for `PYQ`, e.g., `2024`)
 - `options`: array of **at least 4 strings**
 - `correctIndex`: `0`, `1`, `2`, or `3` (0-based index)
