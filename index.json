@@ -1,6 +1,6 @@
 {
-  "version": 5,
-  "updatedAt": "2027-01-01T04:06:06Z",
+  "version": 6,
+  "updatedAt": "2027-01-01T05:09:05Z",
   "items": [
     {
       "id": "bio_the_living_world",
@@ -8,9 +8,9 @@
       "subject": "Biology",
       "classLevel": 11,
       "type": "CHAPTER",
-      "questionCount": 45,
-      "durationSec": 2700,
-      "sizeKb": 42,
+      "questionCount": 50,
+      "durationSec": 3000,
+      "sizeKb": 110,
       "jsonUrl": "chapters/bio_the_living_world.json"
     },
     {
