@@ -1,6 +1,6 @@
 {
-  "version": 6,
-  "updatedAt": "2027-01-01T05:09:05Z",
+  "version": 7,
+  "updatedAt": "2027-01-02T09:52:07Z",
   "items": [
     {
       "id": "bio_the_living_world",
@@ -80,15 +80,15 @@
       "jsonUrl": "chapters/bio_structural_org_animals.json"
     },
     {
-      "id": "bio_cell_unit_of_life",
-      "title": "Cell: The Unit of Life",
+      "id": "bio_cell_the_unit_of_life",
+      "title": "Cell: The Unit of Life (EN/HI)",
       "subject": "Biology",
       "classLevel": 11,
       "type": "CHAPTER",
-      "questionCount": 12,
-      "durationSec": 720,
-      "sizeKb": 12,
-      "jsonUrl": "chapters/bio_cell_unit_of_life.json"
+      "questionCount": 78,
+      "durationSec": 3000,
+      "sizeKb": 114,
+      "jsonUrl": "chapters/bio_cell_the_unit_of_life.json"
     },
     {
       "id": "bio_biomolecules",
